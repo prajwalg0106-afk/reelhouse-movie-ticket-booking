@@ -1,0 +1,3 @@
+@echo off
+echo Starting Reelhouse with persistent SQLite storage...
+call "%~dp0run_sqlite.bat"

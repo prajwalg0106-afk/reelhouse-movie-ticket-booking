@@ -1,0 +1,3 @@
+-- Reelhouse seeds its SQLite database automatically on first launch.
+-- The seed data lives in database/seed.py so showtimes stay relative to
+-- the day the project is run. Start the app with run_sqlite.bat.
